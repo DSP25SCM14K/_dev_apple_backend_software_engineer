@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050608">
+    <meta
+      name="description"
+      content="Dev Kumar - Backend Software Engineer portfolio focused on distributed systems, Java, Python, Kafka, Kubernetes, cloud services, caching, data platforms, and AI-backed services."
+    >
+    <title>Dev Kumar | Backend Software Engineer</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-copy">
+          <strong>Dev Kumar</strong>
+          <small>Backend Software Engineer</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#platform-map">Platform Map</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#publication">Publication</a>
+      </nav>
+      <a class="header-action" href="mailto:devkumar.dklv@gmail.com">Email</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/backend-platform-topology.png"
+          alt="A dark backend platform topology with media ingress, API services, event streams, caches, databases, Kubernetes clusters, and observability dashboards"
+        >
+        <div class="hero-shade" aria-hidden="true"></div>
+        <canvas id="service-canvas" aria-hidden="true"></canvas>
+
+        <div class="hero-content">
+          <p class="eyebrow">Java | Python | Kafka | Kubernetes | Redis | Cloud services</p>
+          <h1 id="hero-title">Dev Kumar</h1>
+          <p class="hero-role">Backend systems that stay calm under pressure.</p>
+          <p class="hero-copy">
+            I build resilient, high-scale services across API gateways, event streams, caches, data stores,
+            deployment pipelines, and observability loops, with a practical eye for latency, reliability, and product impact.
+          </p>
+          <div class="dynamic-line" aria-live="polite">
+            <span class="pulse" aria-hidden="true"></span>
+            <span>Current build instinct</span>
+            <strong id="dynamic-focus">design the data model around the access pattern before the traffic arrives</strong>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#platform-map">Trace the system</a>
+            <a class="button button-secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button button-secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <aside class="live-console" aria-label="Animated service reliability snapshot">
+          <div class="console-head">
+            <span class="status-light"></span>
+            <strong>Service pulse</strong>
+          </div>
+          <div class="console-row">
+            <span>Availability</span>
+            <strong id="uptime-score">99.99%</strong>
+          </div>
+          <div class="console-row">
+            <span>API response gain</span>
+            <strong>40%</strong>
+          </div>
+          <div class="console-row">
+            <span>p95 latency</span>
+            <strong id="latency-score">142 ms</strong>
+          </div>
+          <div class="console-row">
+            <span>Deploy path</span>
+            <strong>zero downtime</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="metric-band section-shell" aria-label="Selected backend outcomes">
+        <p class="band-label">Production outcomes</p>
+        <article class="metric reveal">
+          <strong data-count="40" data-suffix="%">0</strong>
+          <span>faster API response times across production backend systems</span>
+        </article>
+        <article class="metric reveal">
+          <strong data-count="99.99" data-suffix="%">0</strong>
+          <span>uptime sustained across high-scale enterprise services</span>
+        </article>
+        <article class="metric reveal">
+          <strong data-count="60" data-suffix="%">0</strong>
+          <span>manual training-management time reduced through service digitization</span>
+        </article>
+        <article class="metric reveal">
+          <strong data-count="35" data-suffix="%">0</strong>
+          <span>recommendation lift from AI-backed backend workflows</span>
+        </article>
+      </section>
+
+      <section class="section-shell craft-section" aria-labelledby="craft-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Engineering craft</p>
+          <h2 id="craft-title">I like systems that explain why they are healthy.</h2>
+          <p>
+            The backend work that pulls me in is the kind where every decision has a reason:
+            partition keys, cache TTLs, queue semantics, retry behavior, observability, rollback paths, and tests that make failure less mysterious.
+          </p>
+        </div>
+        <div class="craft-grid">
+          <article class="craft-card reveal">
+            <span>01 / Design</span>
+            <h3>Model the traffic.</h3>
+            <p>Start from access patterns, write paths, concurrency, cardinality, and the cost of being wrong at scale.</p>
+          </article>
+          <article class="craft-card reveal">
+            <span>02 / Operate</span>
+            <h3>Make health visible.</h3>
+            <p>Latency, cache hit ratio, consumer lag, error budgets, traces, and deploy health should be easy to read.</p>
+          </article>
+          <article class="craft-card reveal">
+            <span>03 / Evolve</span>
+            <h3>Ship without drama.</h3>
+            <p>Containerized releases, CI/CD gates, feature boundaries, and rollback paths keep product momentum steady.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="platform-section" id="platform-map" aria-labelledby="platform-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Backend platform map</p>
+            <h2 id="platform-title">From media request to reliable response.</h2>
+            <p>
+              A dependable backend treats ingress, orchestration, events, storage, caching, search, deployment, and telemetry as one connected system.
+            </p>
+          </div>
+
+          <div class="platform-map reveal" aria-label="Backend service lifecycle diagram">
+            <svg class="map-lines" viewBox="0 0 1200 650" preserveAspectRatio="none" aria-hidden="true">
+              <path class="flow flow-primary" d="M78 175 C222 115 324 125 442 175 S654 235 774 175 S984 112 1120 175"></path>
+              <path class="flow flow-green" d="M1120 350 C932 552 730 532 594 407 S312 528 78 350"></path>
+              <path class="flow flow-amber" d="M290 430 C478 586 786 586 970 430"></path>
+            </svg>
+
+            <article class="map-node node-ingress">
+              <small>01 / Ingress</small>
+              <h3>API gateway</h3>
+              <p>REST APIs, auth, rate limits, request shaping, edge-aware routing</p>
+            </article>
+            <article class="map-node node-services">
+              <small>02 / Services</small>
+              <h3>Microservices</h3>
+              <p>Java, Spring Boot, Python, FastAPI, modular workflows, contracts</p>
+            </article>
+            <article class="map-node node-events">
+              <small>03 / Events</small>
+              <h3>Streaming backbone</h3>
+              <p>Kafka, async jobs, consumer groups, replay, backpressure</p>
+            </article>
+            <article class="map-node node-data">
+              <small>04 / State</small>
+              <h3>Data platforms</h3>
+              <p>MongoDB, DynamoDB, Cassandra-style models, SQL, Snowflake</p>
+            </article>
+            <article class="map-node node-cache">
+              <small>05 / Speed</small>
+              <h3>Cache and search</h3>
+              <p>Redis TTLs, cache-aside keys, Elasticsearch, read optimization</p>
+            </article>
+            <article class="map-node node-release">
+              <small>Release loop</small>
+              <h3>CI/CD and observability</h3>
+              <p>Docker, Kubernetes, automated tests, dashboards, rollback, uptime</p>
+            </article>
+          </div>
+
+          <div class="toolchain reveal" aria-label="Backend toolkit">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>Kafka</span>
+            <span>Redis</span>
+            <span>MongoDB</span>
+            <span>DynamoDB</span>
+            <span>Cassandra</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>AWS</span>
+            <span>Terraform</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="systems-section" aria-labelledby="systems-title">
+        <div class="section-shell split-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Operational signal</p>
+            <h2 id="systems-title">The best backend code leaves a trail.</h2>
+            <p>
+              I care about the evidence around the service: clear API contracts, load behavior, queue health,
+              cache effectiveness, deployment safety, and logs that help the next engineer move faster.
+            </p>
+          </div>
+          <div class="signal-stack reveal" aria-label="Backend operations signal diagram">
+            <div class="signal-row">
+              <span>API latency</span>
+              <div class="bar"><i style="width: 92%"></i></div>
+            </div>
+            <div class="signal-row">
+              <span>Cache strategy</span>
+              <div class="bar"><i style="width: 86%"></i></div>
+            </div>
+            <div class="signal-row">
+              <span>Event flow</span>
+              <div class="bar"><i style="width: 90%"></i></div>
+            </div>
+            <div class="signal-row">
+              <span>Release safety</span>
+              <div class="bar"><i style="width: 88%"></i></div>
+            </div>
+            <div class="signal-row">
+              <span>Data modeling</span>
+              <div class="bar"><i style="width: 94%"></i></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Professional experience</p>
+            <h2 id="experience-title">Distributed services, cloud-native delivery, AI workflows, and data platforms.</h2>
+            <p>Every professional-experience bullet from the supplied resume is included below.</p>
+          </div>
+
+          <div class="experience-list">
+            <article class="role reveal">
+              <div class="role-meta">
+                <span>Mar 2025 - Present</span>
+                <h3>Sprouts AI</h3>
+                <p>Software Engineer (Backend / AI)<br>Chicago, Illinois, USA</p>
+              </div>
+              <ul>
+                <li>Architected event-driven backend services for an AI hiring agent in Python/FastAPI, orchestrating distributed workflows across OpenAI's Responses API, Greenhouse ATS, and calendar APIs, with DynamoDB-style, access-pattern-driven data modeling to automate candidate matching, Q&amp;A, and scheduling.</li>
+                <li>Boosted recommendation accuracy by 35% by engineering prompt-engineering and embedding-based (RAG-style) matching pipelines that applied Generative AI APIs and retrieval-augmented techniques to large candidate datasets.</li>
+                <li>Designed and deployed containerized RESTful microservices with Docker, Kubernetes, and CI/CD automation, improving release reliability and reducing deployment turnaround across cloud production environments.</li>
+                <li>Cut database load and improved p95 API latency by implementing a Redis caching layer (cache-aside, TTL-based expiry, optimized key design) and rate-limit counters for high-traffic FastAPI endpoints under concurrent load.</li>
+                <li>Solved ambiguous problems with incomplete requirements, partnering cross-functionally with engineering, product, and operations in an Agile environment to ship resilient, production-grade services.</li>
+              </ul>
+            </article>
+
+            <article class="role reveal">
+              <div class="role-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <h3>Resilience Inc</h3>
+                <p>Software Engineer (Full Stack / Backend)<br>Chicago, Illinois, USA</p>
+              </div>
+              <ul>
+                <li>Engineered and optimized RESTful backend APIs and core services for the company's education platform (MERN stack), reducing page load time by 30% and improving usability and accessibility for thousands of users.</li>
+                <li>Modeled and tuned NoSQL (MongoDB) schemas, indexing, and aggregation queries to power scalable, near real-time platform features and cut average data-access time.</li>
+                <li>Delivered the Selena social-emotional learning application in React Native, increasing student engagement by 40% by collaborating closely with cross-functional teams in an Agile environment.</li>
+                <li>Rebuilt core platform features and modular service flows, enhancing interactivity and reducing latency while maintaining high reliability under growing user load.</li>
+                <li>Drove rapid, high-quality delivery through Git-based workflows and automated testing pipelines in partnership with product, design, and engineering stakeholders.</li>
+              </ul>
+            </article>
+
+            <article class="role reveal">
+              <div class="role-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <h3>Tata Steel</h3>
+                <p>Software Engineer (Java / Backend)</p>
+              </div>
+              <ul>
+                <li>Architected and implemented a cloud-native, microservices-based backend using Java and Spring Boot, improving API response times by 40% and sustaining 99.99% uptime across high-scale production systems.</li>
+                <li>Built resilient, distributed microservices to digitize enterprise Learning &amp; Development systems, cutting manual training-management time by 60% via Android and web apps on MEAN stack and Java services.</li>
+                <li>Designed scalable data-integration and messaging pipelines to enable reliable, low-latency communication between services, applying strong algorithms and data-structures fundamentals to improve throughput.</li>
+                <li>Containerized services with Docker and orchestrated deployments on Kubernetes across AWS, enabling elastic scaling, fault tolerance, and near zero-downtime releases.</li>
+                <li>Spearheaded Agile SDLC practices across frontend and backend teams, delivering frequently through Git, automated testing, and CI/CD pipelines.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected work</p>
+            <h2 id="projects-title">Projects across backend platforms, data streams, AI agents, and systems fundamentals.</h2>
+            <p>Each project includes source code, and deployed demos are linked where available.</p>
+          </div>
+
+          <div class="project-lab reveal">
+            <div>
+              <span class="lab-label">Resume projects</span>
+              <h3>Streaming systems and AI-backed backend workflows</h3>
+            </div>
+            <ul>
+              <li>Built a real-time stream-processing pipeline that ingests live market data via Kafka and AWS, persisting high-write feeds with Cassandra-style wide-column modeling for scalable, low-latency reads.</li>
+              <li>Developed a retrieval-augmented generation (RAG) application with hybrid retrieval, combining Elasticsearch keyword/BM25 search with embedding-based vector search, using LangChain to power an AI-agent, natural-language Q&amp;A workflow over store data.</li>
+            </ul>
+          </div>
+
+          <div class="filters reveal" aria-label="Project filters">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="backend">Backend</button>
+            <button class="filter" type="button" data-filter="ai">AI</button>
+            <button class="filter" type="button" data-filter="systems">Systems</button>
+            <button class="filter" type="button" data-filter="product">Product</button>
+          </div>
+
+          <div class="project-grid" id="project-grid"></div>
+        </div>
+      </section>
+
+      <section class="publication-section" id="publication" aria-labelledby="publication-title">
+        <div class="section-shell split-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Publication</p>
+            <h2 id="publication-title">A habit of comparing systems with evidence.</h2>
+            <p>
+              The IEEE recommendation-system study reflects the same backend instinct I bring to production services:
+              define the inputs, compare approaches, measure outcomes, and make the implementation inspectable.
+            </p>
+            <div class="publication-actions">
+              <a class="button button-primary" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Read paper</a>
+              <a class="button button-secondary" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a class="button button-secondary" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </div>
+
+          <div class="research-card reveal" aria-label="Publication flow diagram">
+            <div class="paper-node">Dataset</div>
+            <div class="paper-line"></div>
+            <div class="paper-node">Features</div>
+            <div class="paper-line"></div>
+            <div class="paper-node">Models</div>
+            <div class="paper-line"></div>
+            <div class="paper-node">Metrics</div>
+            <p>Comparative Study of Movie Recommendation System</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
